@@ -1,0 +1,10 @@
+name: Print Readme Content
+on: push
+jobs:
+  print_readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+      - name: print readme contents
+        run: cat README.md
